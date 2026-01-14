@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- CHANGE THIS -->
+    <title>Passer Rating Calculator</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container">
+        <h1>Passer Rating Calculator</h1>
+        <p class="muted">Compare NFL and NCAA passer ratings using official league formulas.</p>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+      <!-- SECTION -->
+      <section class="section">
+        <h2>Calculate Passer Rating</h2>
+        <div class="calc">
+        <input type = "number" id="completions" placeholder="Passing Completions">
+        <input type = "number" id="attempts" placeholder="Passing Attempts">
+        <input type = "number" id="yards" placeholder="Passing Yards">
+        <input type = "number" id="touchdowns" placeholder="Passing Touchdowns">
+        <input type = "number" id="interceptions" placeholder="Interceptions">
+        <button onclick="calculateRating()" class="btn">Calculate Passer Rating</button>
+        <div class="results">
+        <p> NFL Rating: <span id="result"></span></p>
+        <p> NCAA Rating: <span id="resultNCAA"></span></p>
+        </div>
+        </div>
+
+ 
+
+       
+      </section>
+      
+      <section class="section">
+        <div class="card">
+          <h3>What Do These Ratings Mean?</h3>
+          <p>
+            NFL passer ratings range from 0 to 158.3, while NCAA ratings are unbounded. Higher values indicate greater passing efficiency.
+          </p>
+        </div>
+      </section>
+    </main>
+
+ 
+    <footer class="site-footer">
+      <div class="container">
+        <p class="muted small">
+          © 2026 Colin Cano
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
